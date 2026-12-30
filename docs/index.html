@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Yoast SEO Audit — Automated JSON-LD `@graph`, OpenGraph &amp; Canonical CLI Auditor</title>
   <meta name="description" content="Automated CLI and Node.js library that crawls WordPress pages, extracts Yoast SEO `&lt;script type=&quot;application/ld+json&quot;&gt;` `@graph` nodes, and verifies canonical URLs, OpenGraph tags, and `@id` cross-references." />
-  <link rel="canonical" href="https://code.brandonhubbard.com/yoast-seo-audit/" />
+  <link rel="canonical" href="https://docs.hubbardlabs.com/yoast-seo-audit/" />
   <meta property="og:title" content="Yoast SEO Audit — Automated JSON-LD `@graph`, OpenGraph &amp; Canonical CLI Auditor" />
   <meta property="og:description" content="Automated CLI and Node.js library that crawls WordPress pages, extracts Yoast SEO `&lt;script type=&quot;application/ld+json&quot;&gt;` `@graph` nodes, and verifies canonical URLs, OpenGraph tags, and `@id` cross-references." />
-  <meta property="og:url" content="https://code.brandonhubbard.com/yoast-seo-audit/" />
+  <meta property="og:url" content="https://docs.hubbardlabs.com/yoast-seo-audit/" />
   <meta property="og:type" content="website" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -392,13 +392,14 @@
       color: var(--color-accent-cyan, var(--accent, #06b6d4));
     }
   </style>
+  <script src="https://docs.hubbardlabs.com/assets/hubbardlabs-chrome.js" defer></script>
 </head>
 <body>
   <div class="shell">
     <header class="topbar">
       <div class="brand">
         <span class="dot"></span>
-        <a href="https://code.brandonhubbard.com/">Brandon Hubbard Engineering</a>
+        <a href="https://hubbardlabs.com/">Brandon Hubbard Engineering</a>
         <span>/</span>
         <span>yoast-seo-audit</span>
       </div>
@@ -453,7 +454,7 @@
         <div class="wb-col">
           <span class="wb-title">Interactive Yoast SEO JSON-LD `@graph` &amp; Meta Tag Validator</span>
           <label for="simInput">Target URL or JSON-LD `@graph` Payload</label>
-          <textarea id="simInput" rows="4">{&quot;@context&quot;:&quot;https://schema.org&quot;,&quot;@graph&quot;:[{&quot;@type&quot;:&quot;WebSite&quot;,&quot;@id&quot;:&quot;https://code.brandonhubbard.com/#website&quot;,&quot;name&quot;:&quot;Brandon Hubbard&quot;}]}</textarea>
+          <textarea id="simInput" rows="4">{&quot;@context&quot;:&quot;https://schema.org&quot;,&quot;@graph&quot;:[{&quot;@type&quot;:&quot;WebSite&quot;,&quot;@id&quot;:&quot;https://hubbardlabs.com/#website&quot;,&quot;name&quot;:&quot;Brandon Hubbard&quot;}]}</textarea>
           <label for="simMode">Validation Ruleset</label>
           <select id="simMode">
               <option value="0">Full Yoast `@graph` Node Integrity + Dangling `@id` Reference Check</option>
@@ -494,16 +495,16 @@
     <section class="panel" id="panel-arch">
       <span class="wb-title">Production Engineering Specifications</span>
       <pre><code>Repository:    https://github.com/bhubbard/yoast-seo-audit
-Live Studio:   https://code.brandonhubbard.com/yoast-seo-audit/
-Portal:        https://code.brandonhubbard.com/
-Install:       npx yoast-seo-audit https://code.brandonhubbard.com/
+Live Studio:   https://docs.hubbardlabs.com/yoast-seo-audit/
+Portal:        https://hubbardlabs.com/
+Install:       npx yoast-seo-audit https://hubbardlabs.com/
 Design System: Brandon Hubbard Swiss Modernist (#0A0A0C / 1px Exposed Structural Grid)</code></pre>
     </section>
 
     <footer>
       <span>&copy; 2026 Brandon Hubbard — Swiss Modernist Systems Engineering</span>
       <span>
-        <a href="https://code.brandonhubbard.com/">Engineering Portal</a> &middot;
+        <a href="https://hubbardlabs.com/">Engineering Portal</a> &middot;
         <a href="https://github.com/bhubbard/yoast-seo-audit">GitHub Source</a>
       </span>
     </footer>
@@ -511,7 +512,7 @@ Design System: Brandon Hubbard Swiss Modernist (#0A0A0C / 1px Exposed Structural
 
   <script>
     const REPO = "yoast-seo-audit";
-    const DEFAULT_INPUT = "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"WebSite\",\"@id\":\"https://code.brandonhubbard.com/#website\",\"name\":\"Brandon Hubbard\"}]}";
+    const DEFAULT_INPUT = "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"WebSite\",\"@id\":\"https://hubbardlabs.com/#website\",\"name\":\"Brandon Hubbard\"}]}";
     const simInput = document.getElementById('simInput');
     const simMode = document.getElementById('simMode');
     const simOutput = document.getElementById('simOutput');
@@ -555,7 +556,7 @@ Design System: Brandon Hubbard Swiss Modernist (#0A0A0C / 1px Exposed Structural
     });
 
     document.getElementById('copyBtn').addEventListener('click', (e) => {
-      navigator.clipboard.writeText("npx yoast-seo-audit https://code.brandonhubbard.com/");
+      navigator.clipboard.writeText("npx yoast-seo-audit https://hubbardlabs.com/");
       e.target.textContent = 'Copied ✓';
       setTimeout(() => e.target.textContent = 'Copy', 1500);
     });
